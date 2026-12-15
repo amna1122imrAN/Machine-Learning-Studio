@@ -1,0 +1,265 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071321"><title>Semester Project | MATH 461 ML Studio</title><link rel="icon" href="assets/favicon.svg"><style>
+:root{--bg:#071321;--bg2:#0b1b2d;--panel:#102238;--panel2:#142b43;--line:#29445d;--text:#edf6ff;--muted:#a8bdd1;--teal:#55e6cb;--blue:#82aaff;--gold:#f8c97c;--pink:#f28cb1;--shadow:0 20px 55px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#123b4c 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--panel2);color:var(--text);font-weight:700}button:hover{border-color:var(--teal);transform:translateY(-1px)}button.primary{background:var(--teal);color:#06251f;border-color:var(--teal)}button.ghost{background:transparent}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;background:#091a2b;color:var(--text)}input[type=range]{padding:0;accent-color:var(--teal)}label{display:block;color:var(--muted);font-size:13px;font-weight:650;margin:8px 0}header{position:sticky;top:0;z-index:20;background:#081626eF;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.topbar{max-width:1440px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:900;letter-spacing:-.4px}.brand span{color:var(--teal)}.nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.nav a{font-size:12px;color:var(--muted);padding:7px 10px;border-radius:8px}.nav a:hover,.nav a.active{background:#17384a;color:var(--teal);text-decoration:none}.wrap{max-width:1440px;margin:auto;padding:28px 24px 70px}.hero{position:relative;overflow:hidden;padding:clamp(28px,5vw,62px);border:1px solid #2c5366;border-radius:24px;background:radial-gradient(circle at 85% 20%,#1d6b6b55,transparent 28%),linear-gradient(125deg,#10263e,#12394b 65%,#0b514d);box-shadow:var(--shadow)}.kicker{color:var(--teal);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:900}.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.02;letter-spacing:-.055em;max-width:900px;margin:12px 0}.hero p{max-width:740px;color:#d0e2ef;font-size:17px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.hero-orb{position:absolute;width:270px;height:270px;border:1px solid #55e6cb55;border-radius:50%;right:7%;top:12%;box-shadow:0 0 70px #55e6cb22,inset 0 0 60px #55e6cb12}.hero-orb:before,.hero-orb:after{content:"";position:absolute;inset:30px;border:1px dashed #82aaff66;border-radius:50%;transform:rotateX(65deg) rotate(25deg)}.hero-orb:after{transform:rotateY(65deg) rotate(-25deg)}.hero-orb i{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);top:45px;left:45px;box-shadow:0 0 24px var(--gold)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat,.card,.panel{background:linear-gradient(145deg,#102238,#0c1d30);border:1px solid var(--line);border-radius:15px;padding:18px}.stat b{display:block;color:var(--teal);font-size:26px;letter-spacing:-1px}.stat span,.muted{color:var(--muted);font-size:13px}.section{margin:34px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}.section h2{font-size:26px;letter-spacing:-.03em;margin:0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{transition:.2s}.card:hover{border-color:#3e827e;transform:translateY(-2px)}.card h3{margin:8px 0;font-size:17px}.card p{color:var(--muted);font-size:13px}.eyetag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);font-weight:900}.pill{display:inline-block;padding:4px 9px;border-radius:99px;background:#17384a;color:var(--teal);font-size:11px;font-weight:800}.split{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.list{padding-left:20px;color:var(--muted)}.list li{margin:7px 0}.callout{border-left:3px solid var(--teal);background:#102b3b;padding:14px 16px;border-radius:0 10px 10px 0;color:#d4e6f0}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.toolbar a,.toolbar button{font-size:12px}.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px}.metric{padding:12px;border:1px solid var(--line);border-radius:10px;background:#0a1a2a}.metric b{display:block;color:var(--teal);font-size:21px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{color:var(--teal);background:#142c42}pre,code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}pre{white-space:pre-wrap;overflow:auto;background:#061321;border:1px solid var(--line);border-radius:12px;padding:16px;color:#b9e8dc;font-size:12px;line-height:1.6}.control-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.result{background:#0b2b35;border:1px solid #28665f;border-radius:12px;padding:14px;color:#d9fff6;margin-top:12px}.result strong{color:var(--teal)}canvas{display:block;width:100%;height:330px;background:#081827;border:1px solid var(--line);border-radius:12px}.progress{height:8px;background:#20384d;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--blue));width:0}.quiz-q{border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0;background:#0c1e30}.quiz-q label{display:flex;gap:8px;align-items:flex-start;font-weight:450}.quiz-q input{width:auto;margin-top:4px}.good{color:var(--teal)}.bad{color:var(--pink)}footer{border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:12px;text-align:center}.small{font-size:12px;color:var(--muted)}.notice{background:#302817;border:1px solid #725b2d;color:#f5dfb1;padding:12px;border-radius:10px;font-size:13px}.badge{display:inline-block;border:1px solid #35536b;border-radius:7px;padding:3px 7px;color:var(--muted);font-size:11px}@media(max-width:900px){.hero-orb{opacity:.25;right:-80px}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.topbar{align-items:flex-start;flex-direction:column}.nav{justify-content:flex-start}.wrap{padding:18px 14px 50px}.grid{grid-template-columns:1fr}.control-grid{grid-template-columns:1fr}.hero{padding:25px}.hero-orb{display:none}.stats{grid-template-columns:repeat(2,1fr)}.section h2{font-size:22px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+</style></head><body><header><div class="topbar"><a class="brand" href="index.html">MATH <span>461</span> / ML STUDIO</a><nav class="nav"><a href="index.html">Overview</a><a href="course-lab.html">19 Modules & Labs</a><a href="artifacts.html">Digital Artifacts</a><a href="project.html">Semester Project</a><a href="assessment.html">Assessment</a><a href="datasets.html">Datasets</a><a href="python-lab.html">Python Lab</a><a href="about.html">About</a></nav></div></header><main class="wrap">
+<section class="hero">
+  <div class="hero-orb"><i></i></div>
+  <div class="kicker">MATH 461 · Semester project · Applied machine learning</div>
+  <h1>Dead Stock<br><span style="color:var(--teal)">Early Warning</span></h1>
+  <p>An inventory intelligence concept that identifies products at risk of becoming dead stock, highlights capital tied up in slow-moving items, and helps inventory teams take action earlier.</p>
+  <div class="hero-actions">
+    <a href="#risk-lab"><button class="primary" type="button">Explore the risk-screening demo</button></a>
+    <a href="#methodology"><button class="ghost" type="button">View project methodology</button></a>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:22px">
+    <span class="badge">Student: Amna Imran</span>
+    <span class="badge">Roll No: BSE-23-18</span>
+    <span class="badge">BS Mathematics · Semester VII</span>
+    <span class="badge">BZU Multan · CASPAM</span>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stat"><b>01</b><span>Inventory risk screening</span></div>
+  <div class="stat"><b>RF</b><span>Proposed core ML algorithm</span></div>
+  <div class="stat"><b>CSV</b><span>Input data format</span></div>
+  <div class="stat"><b>AI + Math</b><span>Research and software focus</span></div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div><div class="kicker">Project overview</div><h2>Why this project matters</h2></div><span class="pill">Inventory analytics</span></div>
+  <div class="split">
+    <article class="panel">
+      <h3>Problem statement</h3>
+      <p class="muted">Businesses may hold products that remain unsold for long periods or move much more slowly than expected. Such stock occupies storage space and ties up working capital. If slow movement is noticed late, the business may face avoidable holding costs, markdowns, wastage or write-offs.</p>
+      <p class="muted">The project proposes an early-warning system that analyses historical inventory and sales information to flag products that may become dead stock. It is designed to support human decisions, not automatically make purchasing or disposal decisions.</p>
+    </article>
+    <article class="panel">
+      <h3>Main objective</h3>
+      <p class="muted">Develop a practical machine-learning-based decision-support concept that detects patterns associated with slow-moving inventory and presents understandable risk alerts through a simple dashboard.</p>
+      <ul class="list">
+        <li>Identify products with low or no recent sales.</li>
+        <li>Estimate dead-stock risk using historical patterns.</li>
+        <li>Show stock age, sales movement and tied-up stock value.</li>
+        <li>Help users prioritise review and inventory action.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section grid">
+  <article class="card"><span class="eyetag">01 / Detect</span><h3>Find slow-moving items</h3><p>Review last-sale dates, inventory age and sales frequency to identify products needing attention.</p></article>
+  <article class="card"><span class="eyetag">02 / Predict</span><h3>Estimate future risk</h3><p>Train and validate a Random Forest classifier on properly labelled historical inventory records.</p></article>
+  <article class="card"><span class="eyetag">03 / Act</span><h3>Support decisions</h3><p>Present clear risk levels and evidence so inventory staff can investigate suitable next steps.</p></article>
+</section>
+
+<section class="section" id="methodology">
+  <div class="section-head"><div><div class="kicker">Research design</div><h2>Data, variables and methodology</h2></div></div>
+  <div class="split">
+    <article class="panel">
+      <h3>Required data and key variables</h3>
+      <p class="muted">The following fields are proposed for a real inventory dataset. Availability and definitions must be confirmed with the organisation before model training.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Variable</th><th>Meaning / use</th></tr></thead>
+        <tbody>
+          <tr><td>Product ID</td><td>Unique identifier for each stock item.</td></tr>
+          <tr><td>Category</td><td>Product group or inventory category.</td></tr>
+          <tr><td>Stock quantity</td><td>Current quantity available in inventory.</td></tr>
+          <tr><td>Days in inventory</td><td>How long the current stock has been held.</td></tr>
+          <tr><td>Days since last sale</td><td>Recency of the product's most recent sale.</td></tr>
+          <tr><td>Monthly sales</td><td>Recent sales movement / demand indicator.</td></tr>
+          <tr><td>Unit cost</td><td>Cost per unit, used to estimate tied-up stock value.</td></tr>
+          <tr><td>Supplier lead time</td><td>Expected time between placing and receiving an order.</td></tr>
+          <tr><td>Dead-stock label</td><td>Historical target label, defined with business experts.</td></tr>
+        </tbody>
+      </table></div>
+    </article>
+    <article class="panel">
+      <h3>Machine learning workflow</h3>
+      <ol class="list">
+        <li><b>Collect:</b> obtain permitted historical stock and sales records.</li>
+        <li><b>Understand:</b> inspect columns, units, missing values and duplicates.</li>
+        <li><b>Prepare:</b> clean data, encode categories and create useful features.</li>
+        <li><b>Label:</b> define a consistent dead-stock outcome with domain experts.</li>
+        <li><b>Split:</b> use a time-aware train/validation/test split to avoid future-data leakage.</li>
+        <li><b>Train:</b> fit a Random Forest classifier and compare with simple baselines.</li>
+        <li><b>Evaluate:</b> examine precision, recall, F1-score, confusion matrix and PR-AUC.</li>
+        <li><b>Deploy:</b> present validated risk results in a dashboard and monitor performance.</li>
+      </ol>
+    </article>
+  </div>
+</section>
+
+<section class="section grid">
+  <article class="card">
+    <span class="eyetag">Selected algorithm</span><h3>Random Forest Classifier</h3>
+    <p>Random Forest combines multiple decision trees. Each tree learns from a sampled part of the training data and considers selected features. The trees vote on the class; the combined result is generally more stable than relying on one tree alone.</p>
+    <p><b>Why consider it?</b> It can model non-linear relationships, work with mixed inventory indicators after suitable preprocessing, and provide feature-importance estimates for interpretation.</p>
+  </article>
+  <article class="card">
+    <span class="eyetag">Comparison</span><h3>Other algorithms</h3>
+    <p><b>Logistic Regression:</b> useful, interpretable baseline; may underfit complex patterns.</p>
+    <p><b>Decision Tree:</b> easy to explain; a single tree can overfit.</p>
+    <p><b>Random Forest:</b> often robust; less transparent than one tree and requires tuning.</p>
+    <p><b>Gradient Boosting:</b> strong alternative; may need more careful tuning.</p>
+  </article>
+  <article class="card">
+    <span class="eyetag">Responsible use</span><h3>Limitations to manage</h3>
+    <p>Predictions depend on accurate, representative historical data and a clear target definition. Seasonal demand, discontinued products, promotions and supply disruptions can affect movement.</p>
+    <p>Model quality must be measured on unseen future periods. A risk alert is a prompt for human review, not proof that an item will never sell.</p>
+  </article>
+</section>
+
+<section class="section">
+  <div class="section-head"><div><div class="kicker">Digital artifact</div><h2>Proposed software architecture</h2></div></div>
+  <div class="grid">
+    <article class="card"><h3>Front-end</h3><p>Responsive dashboard with CSV upload, inventory summary cards, risk-level filters, charts, product details and downloadable reports.</p></article>
+    <article class="card"><h3>Back-end</h3><p>Python service for data validation, preprocessing, model training/inference, risk scoring, evaluation and report generation.</p></article>
+    <article class="card"><h3>Communication layer</h3><p>REST API or controlled application calls pass validated inventory records to the prediction service and return structured results.</p></article>
+    <article class="card"><h3>Data layer</h3><p>CSV or a database stores product, stock, sales and model-output records with access controls and documented data definitions.</p></article>
+    <article class="card"><h3>Desired artifact</h3><p>An interactive Dead Stock Early Warning dashboard that ranks items by risk and explains the indicators behind each alert.</p></article>
+    <article class="card"><h3>ML aspects</h3><p>Feature engineering, supervised classification, train/test validation, model comparison, evaluation, monitoring and explainability.</p></article>
+  </div>
+</section>
+
+<section class="panel section" id="risk-lab">
+  <div class="kicker">Interactive digital artifact · Local demo</div>
+  <h2>Inventory risk screening lab</h2>
+  <p class="muted">Load the illustrative sample or upload your own CSV. This browser demo uses a transparent rule-based screening score to demonstrate the dashboard workflow. It is <b>not a trained Random Forest model</b> and its thresholds are examples only. The proposed Random Forest model requires a real, labelled historical dataset and proper validation.</p>
+  <div class="toolbar">
+    <button class="primary" id="loadDemo" type="button">Load sample inventory</button>
+    <label style="margin:0;min-width:220px">Upload inventory CSV <input id="csvfile" type="file" accept=".csv,text/csv"></label>
+    <button class="ghost" id="downloadTemplate" type="button">Download CSV template</button>
+  </div>
+  <div class="notice" id="dataStatus">No inventory data loaded. Load the sample or upload a CSV with the required columns.</div>
+  <div class="stats" id="summaryStats">
+    <div class="stat"><b id="totalItems">—</b><span>Products analysed</span></div>
+    <div class="stat"><b id="highRisk">—</b><span>High-risk products</span></div>
+    <div class="stat"><b id="mediumRisk">—</b><span>Medium-risk products</span></div>
+    <div class="stat"><b id="capitalLocked">—</b><span>Estimated stock value</span></div>
+  </div>
+  <div class="control-grid">
+    <div><label for="riskFilter">Show risk category</label><select id="riskFilter"><option value="All">All risk levels</option><option value="High">High risk</option><option value="Medium">Medium risk</option><option value="Low">Low risk</option></select></div>
+    <div><label for="searchItem">Search product or category</label><input id="searchItem" type="search" placeholder="Type an item ID or category"></div>
+  </div>
+  <div class="tablewrap" style="margin-top:16px"><table id="riskTable">
+    <thead><tr><th>Product</th><th>Category</th><th>Stock</th><th>Days since sale</th><th>Monthly sales</th><th>Risk score</th><th>Risk level</th><th>Stock value</th></tr></thead>
+    <tbody><tr><td colspan="8" class="muted">Your analysed products will appear here.</td></tr></tbody>
+  </table></div>
+  <div class="result" id="insightBox">Screening insights will appear here after data is loaded.</div>
+  <p class="small">Required CSV headers: <code>product_id,category,stock_qty,days_in_inventory,days_since_last_sale,monthly_sales,unit_cost</code>. Numeric fields must contain valid non-negative numbers. The demo runs in your browser; uploaded data is not sent to a server.</p>
+</section>
+
+<section class="section split">
+  <article class="panel">
+    <h2>Expected advantages</h2>
+    <ul class="list">
+      <li>Earlier visibility of products with weak sales movement.</li>
+      <li>Better prioritisation of inventory reviews.</li>
+      <li>Clearer view of stock value tied up in slow-moving products.</li>
+      <li>A repeatable, data-driven process for inventory monitoring.</li>
+    </ul>
+  </article>
+  <article class="panel">
+    <h2>Research limitations and future work</h2>
+    <ul class="list">
+      <li>Obtain a sufficiently large, quality-checked and labelled dataset.</li>
+      <li>Agree on a business-specific definition of dead stock.</li>
+      <li>Compare models using time-aware validation and suitable metrics.</li>
+      <li>Add seasonality, promotions, returns and stockout information where available.</li>
+      <li>Test the dashboard with inventory staff and monitor model drift.</li>
+    </ul>
+  </article>
+</section>
+</main><footer>MATH 461 · Fundamentals of Machine Learning · CASPAM / BZU Multan · Fall 2026<br>Dead Stock Early Warning · Educational prototype. Illustrative screening thresholds are not a trained or validated prediction model.</footer><script>
+"use strict";
+const $ = s => document.querySelector(s);
+let inventory = [];
+const required = ["product_id","category","stock_qty","days_in_inventory","days_since_last_sale","monthly_sales","unit_cost"];
+const sample = [
+["P-101","Electronics",42,145,82,2,1850],
+["P-102","Home goods",18,38,12,15,650],
+["P-103","Stationery",120,210,125,1,45],
+["P-104","Clothing",35,95,48,4,900],
+["P-105","Kitchen",9,25,8,22,1250],
+["P-106","Electronics",27,175,101,0,3200],
+["P-107","Beauty",55,70,30,7,380],
+["P-108","Home goods",14,130,68,2,1450],
+["P-109","Stationery",200,18,4,60,22],
+["P-110","Clothing",24,160,115,0,1100]
+];
+function parseCSV(text) {
+  const lines = text.trim().split(/\r?\n/);
+  if (lines.length < 2) throw new Error("CSV must contain a header and at least one product row.");
+  const headers = lines[0].replace(/^\uFEFF/,"").split(",").map(x=>x.trim().toLowerCase());
+  const indexes = required.map(k=>headers.indexOf(k));
+  if (indexes.some(i=>i<0)) throw new Error("Missing required columns. Required: "+required.join(", "));
+  const data = lines.slice(1).filter(x=>x.trim()).map((line,i)=>{
+    const cells=line.split(",").map(x=>x.trim());
+    const obj={};
+    required.forEach((key,j)=>obj[key]=j<2?cells[indexes[j]]:Number(cells[indexes[j]]));
+    if (!obj.product_id || !obj.category) throw new Error("Missing product ID or category near data row "+(i+1)+".");
+    for (const key of required.slice(2)) if (!Number.isFinite(obj[key]) || obj[key]<0) throw new Error("Invalid non-negative numeric value for "+key+" near data row "+(i+1)+".");
+    return obj;
+  });
+  if (!data.length) throw new Error("No valid product rows found.");
+  return data;
+}
+function assess(item) {
+  let score=0, reasons=[];
+  if(item.days_since_last_sale>=90){score+=35;reasons.push("no recent sale (90+ days)");}
+  else if(item.days_since_last_sale>=60){score+=25;reasons.push("last sale was 60–89 days ago");}
+  else if(item.days_since_last_sale>=30){score+=12;reasons.push("last sale was 30–59 days ago");}
+  if(item.days_in_inventory>=180){score+=30;reasons.push("inventory age is 180+ days");}
+  else if(item.days_in_inventory>=90){score+=20;reasons.push("inventory age is 90–179 days");}
+  else if(item.days_in_inventory>=45){score+=10;reasons.push("inventory age is 45–89 days");}
+  if(item.monthly_sales===0){score+=25;reasons.push("zero monthly sales");}
+  else if(item.monthly_sales<=2){score+=18;reasons.push("very low monthly sales");}
+  else if(item.monthly_sales<=5){score+=8;reasons.push("low monthly sales");}
+  score=Math.min(100,score);
+  const level=score>=65?"High":score>=35?"Medium":"Low";
+  return {...item,score,level,reasons,value:item.stock_qty*item.unit_cost};
+}
+function money(n){return new Intl.NumberFormat(undefined,{maximumFractionDigits:0}).format(n);}
+function render(){
+  const assessed=inventory.map(assess);
+  const high=assessed.filter(x=>x.level==="High").length;
+  const medium=assessed.filter(x=>x.level==="Medium").length;
+  const totalValue=assessed.reduce((s,x)=>s+x.value,0);
+  $("#totalItems").textContent=assessed.length;
+  $("#highRisk").textContent=high;
+  $("#mediumRisk").textContent=medium;
+  $("#capitalLocked").textContent=money(totalValue);
+  const filter=$("#riskFilter").value, query=$("#searchItem").value.toLowerCase();
+  const shown=assessed.filter(x=>(filter==="All"||x.level===filter)&&(x.product_id.toLowerCase().includes(query)||x.category.toLowerCase().includes(query)));
+  const tbody=$("#riskTable tbody");
+  tbody.innerHTML=shown.length?shown.map(x=>`<tr>
+    <td><b>${escapeHTML(x.product_id)}</b></td><td>${escapeHTML(x.category)}</td>
+    <td>${x.stock_qty}</td><td>${x.days_since_last_sale}</td><td>${x.monthly_sales}</td>
+    <td>${x.score}/100</td><td><span class="pill" style="color:${x.level==="High"?"#f28cb1":x.level==="Medium"?"#f8c97c":"#55e6cb"}">${x.level}</span></td><td>${money(x.value)}</td>
+  </tr>`).join(""):`<tr><td colspan="8" class="muted">No products match this filter.</td></tr>`;
+  const highItems=assessed.filter(x=>x.level==="High").sort((a,b)=>b.score-a.score).slice(0,3);
+  $("#insightBox").innerHTML=`<strong>Screening summary:</strong> ${high} high-risk, ${medium} medium-risk and ${assessed.length-high-medium} low-risk products. Estimated total stock value: <strong>${money(totalValue)}</strong>.`+
+    (highItems.length?`<br><br><strong>Priority review:</strong> ${highItems.map(x=>escapeHTML(x.product_id)+" ("+x.score+"/100)").join(", ")}. Review the underlying sales and inventory records before taking action.`:"<br><br>No high-risk products were flagged by this illustrative screening score.");
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function load(data,label){
+  inventory=data;
+  $("#dataStatus").textContent=`Loaded ${data.length} inventory records from ${label}.`;
+  render();
+}
+$("#loadDemo").addEventListener("click",()=>load(sample.map(a=>Object.fromEntries(required.map((k,i)=>[k,i<2?a[i]:Number(a[i])]))),"the built-in illustrative sample"));
+$("#csvfile").addEventListener("change",async e=>{
+  const file=e.target.files[0]; if(!file)return;
+  try{load(parseCSV(await file.text()),file.name);}
+  catch(err){$("#dataStatus").textContent=err.message;inventory=[];render();}
+});
+$("#riskFilter").addEventListener("change",render);
+$("#searchItem").addEventListener("input",render);
+$("#downloadTemplate").addEventListener("click",()=>{
+  const csv=[required.join(","),...sample.slice(0,3).map(a=>a.join(","))].join("\n");
+  const url=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+  const a=document.createElement("a");a.href=url;a.download="dead_stock_inventory_template.csv";a.click();URL.revokeObjectURL(url);
+});
+$("#loadDemo").click();
+</script></body></html>
